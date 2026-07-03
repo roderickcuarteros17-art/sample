@@ -12,6 +12,10 @@
      $word= substr_count($phrase, "A");
      echo $word;
 
+     $phrase= "AYAW KOL BATA";
+     $word= substr_count($phrase, "A");
+     echo $word;
+
      ?>
     </body>
     </html>
